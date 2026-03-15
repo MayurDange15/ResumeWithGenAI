@@ -26,7 +26,7 @@ async function registerUserController(req, res) {
 
   const hashedPassword = await bycrypt.hash(password, 10);
 
-  const newUser = await userModelc.create({
+  const newUser = await userModel.create({
     username,
     email,
     password: hashedPassword,
